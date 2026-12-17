@@ -17,14 +17,15 @@
     </Project>
     <Project Path="samples/Avalonia.Controls.WebView.Samples.Browser/Avalonia.Controls.WebView.Samples.Browser.csproj" />
     <Project Path="samples/Avalonia.Controls.WebView.Samples.Desktop/Avalonia.Controls.WebView.Samples.Desktop.csproj" />
-    <Project Path="samples/Avalonia.Controls.WebView.Samples.Oidc/Avalonia.Controls.WebView.Samples.Oidc.csproj" />
     <Project Path="samples/Avalonia.Controls.WebView.Samples.iOS/Avalonia.Controls.WebView.Samples.iOS.csproj" />
+    <Project Path="samples/Avalonia.Controls.WebView.Samples.Oidc/Avalonia.Controls.WebView.Samples.Oidc.csproj" />
     <Project Path="samples/Avalonia.Controls.WebView.Samples/Avalonia.Controls.WebView.Samples.csproj">
       <Platform Solution="*|x64" Project="x64" />
       <Platform Solution="*|x86" Project="x86" />
     </Project>
     <Project Path="samples/Avalonia.Xpf.Controls.WebView.Samples/Avalonia.Xpf.Controls.WebView.Samples.csproj" />
     <Project Path="samples/NativeWebViewTest/NativeWebViewTest.csproj" />
+    <Project Path="samples/TestNavigateToString/TestNavigateToString.csproj" Id="461bef75-63fd-4b23-bbb3-718016b2c3fb" />
   </Folder>
   <Folder Name="/Solution Items/">
     <File Path=".editorconfig" />
