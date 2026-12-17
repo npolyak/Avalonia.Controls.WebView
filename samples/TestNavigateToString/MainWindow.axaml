@@ -15,11 +15,13 @@
         <StackPanel Orientation="Horizontal"
                     HorizontalAlignment="Center"
                     Margin="10">
-
-
             <Button x:Name="GeneratePlotFromFileStringButton"
                     Content="Generate Plot from File String"
-                    Margin="0,0,10,0"
+                    Margin="0,0,20,0"
+                    HorizontalAlignment="Center"/>
+            <Button x:Name="GeneratePlotFromFileLocationButton"
+                    Content="Generate Plot from File Location"
+                    Margin="0,0,0,0"
                     HorizontalAlignment="Center"/>
         </StackPanel>
         <NativeWebView x:Name="TheWebView" 
